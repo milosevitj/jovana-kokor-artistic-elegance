@@ -27,20 +27,6 @@ interface Gig {
 
 const upcomingGigs: Gig[] = [
   
- 
-  {
-    id: "some-sing-special",
-    date: "2026-09-24",
-    venue: "Wilhelm 13",
-    venueDe: "Wilhelm 13",
-    venueEn: "Wilhelm 13",
-    city: "Oldenburg",
-    cityDe: "Oldenburg",
-    cityEn: "Oldenburg",
-    titleDe: '"Some Sing Special" – JoyWanna & The Spicy Jam',
-    titleEn: '"Some Sing Special" – JoyWanna & The Spicy Jam',
-    eventUrl: "https://wilhelm13.de/reservieren.php?eventid=1200",
-  },
   {
     id: "sage-und-schreibe",
     date: "2026-10-24",
@@ -54,19 +40,6 @@ const upcomingGigs: Gig[] = [
     titleEn: 'Creative format "Sage & Schreibe"',
     },
   {
-    id: "haus-der-kultur",
-    date: "2026-11-07",
-    time: "20:00",
-    venue: "Haus der Kultur",
-    venueDe: "Haus der Kultur",
-    venueEn: "Haus der Kultur",
-    city: "Rhauderfehn",
-    cityDe: "Rhauderfehn",
-    cityEn: "Rhauderfehn",
-    titleDe: "JoyWanna & The Spicy Jam",
-    titleEn: "JoyWanna & The Spicy Jam",
-  },
-  {
     id: "christmas-gala",
     date: "2026-12-15",
     venue: "Kulturzentrum PFL",
@@ -78,6 +51,19 @@ const upcomingGigs: Gig[] = [
     titleDe: "Die Christmas Gala – Esther Filly & JoyWanna – Just Voice&Piano",
     titleEn: "The Christmas Gala – Esther Filly & JoyWanna – Just Voice&Piano",
     ticketUrl: "https://www.eventim-light.com/de/a/63650739d2c2fd7ad1d49e0e/e/69e616c7a0dffb398745e571?fbclid=IwY2xjawTYF_lleHRuA2FlbQIxMABicmlkETE0WlEzZ2g4dXFoVVpTcVdFc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHissoAqHTBDixnHRWmDtJOLrCyqgRQ-f1XIvIZ1xDICs6XyDJrMcEeXj3-pr_aem_TwCdnaTDzYHlYpb-0E7OdA",
+  },
+   {
+    id: "haus-der-kultur",
+    date: "2026-01-30",
+    time: "20:00",
+    venue: "Haus der Kultur",
+    venueDe: "Haus der Kultur",
+    venueEn: "Haus der Kultur",
+    city: "Rhauderfehn",
+    cityDe: "Rhauderfehn",
+    cityEn: "Rhauderfehn",
+    titleDe: "JoyWanna & The Spicy Jam",
+    titleEn: "JoyWanna & The Spicy Jam",
   },
 ];
 

@@ -829,67 +829,6 @@ function TheSpicyJamContent() {
 
             <div className="max-w-4xl mx-auto space-y-6">
 
-              {/* September 24 */}
-
-              <article className="group bg-background border border-border rounded-sm p-6 md:p-8 card-hover">
-
-                <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
-
-                  <div className="flex items-start gap-4 md:w-1/4">
-
-                    <Calendar className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
-
-                    <div>
-                      <p className="font-medium">
-                        {language === 'de'
-                          ? '24. September 2026'
-                          : 'September 24, 2026'}
-                      </p>
-                    </div>
-
-                  </div>
-
-
-                  <div className="flex-1">
-
-                    <h3 className="font-serif text-xl md:text-2xl mb-2 group-hover:text-primary transition-colors">
-                      “Some Sing Special” – JoyWanna & The Spicy Jam
-                    </h3>
-
-                    <div className="flex items-center gap-2 text-muted-foreground">
-
-                      <MapPin className="w-4 h-4" />
-
-                      <span>
-                        Wilhelm 13, Oldenburg
-                      </span>
-
-                    </div>
-
-                  </div>
-
-
-                  <div className="flex flex-col items-start md:items-end gap-2">
-
-                    <a
-                      href="https://wilhelm13.de/reservieren.php?eventid=1200"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 text-sm font-medium text-primary hover:underline"
-                    >
-
-                      {copy.buyTickets}
-
-                      <ExternalLink className="w-4 h-4" />
-
-                    </a>
-
-                  </div>
-
-                </div>
-
-              </article>
-
 
               {/* November 7 */}
 
@@ -905,8 +844,8 @@ function TheSpicyJamContent() {
 
                       <p className="font-medium">
                         {language === 'de'
-                          ? '7. November 2026'
-                          : 'November 7, 2026'}
+                          ? '30. January 2026'
+                          : 'January 30, 2026'}
                       </p>
 
                       <p className="text-muted-foreground text-sm">
