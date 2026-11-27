@@ -1,3 +1,4 @@
+
 import { useState } from "react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Calendar, MapPin, ExternalLink, X } from "lucide-react";
@@ -26,22 +27,25 @@ interface Gig {
 }
 
 const upcomingGigs: Gig[] = [
-  
   {
-    id: "sage-und-schreibe",
-    date: "2026-10-24",
-    venue: "Lesung · Klavierbegleitung",
-    venueDe: "Lesung · Klavierbegleitung",
-    venueEn: "Reading · Piano Accompaniment",
+    id: "Polygenos",
+    date: "2026-12-01",
+    time: "20:00",
+    venue: "Polyester",
+    venueDe: "Polyester",
+    venueEn: "Polyester",
     city: "Oldenburg",
     cityDe: "Oldenburg",
     cityEn: "Oldenburg",
-    titleDe: 'Kreativformat „Sage & Schreibe"',
-    titleEn: 'Creative format "Sage & Schreibe"',
-    },
+    titleDe: "JoyWanna & The Spicy Jam live im Poly!",
+    titleEn: "JoyWanna & The Spicy Jam live at Poly!",
+    ticketUrl: "https://www.polygenos.de/2026/11/joywanna-the-spicy-jam-live-im-poly/",
+  },
+
   {
     id: "christmas-gala",
     date: "2026-12-15",
+    time: "19:00",
     venue: "Kulturzentrum PFL",
     venueDe: "Kulturzentrum PFL",
     venueEn: "Kulturzentrum PFL",
@@ -50,9 +54,10 @@ const upcomingGigs: Gig[] = [
     cityEn: "Oldenburg",
     titleDe: "Die Christmas Gala – Esther Filly & JoyWanna – Just Voice&Piano",
     titleEn: "The Christmas Gala – Esther Filly & JoyWanna – Just Voice&Piano",
-    ticketUrl: "https://www.eventim-light.com/de/a/63650739d2c2fd7ad1d49e0e/e/69e616c7a0dffb398745e571?fbclid=IwY2xjawTYF_lleHRuA2FlbQIxMABicmlkETE0WlEzZ2g4dXFoVVpTcVdFc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHissoAqHTBDixnHRWmDtJOLrCyqgRQ-f1XIvIZ1xDICs6XyDJrMcEeXj3-pr_aem_TwCdnaTDzYHlYpb-0E7OdA",
+    ticketUrl: "https://www.eventim-light.com/de/a/63650739d2c2fd7ad1d49e0e/e/69e616c7a0dffb398745e571?fbclid=IwY2xjawTYF_lleHRuA2FlbQIxMABicmlkETE0WlEzZ2h4dXFoVVpTcVdFc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHissoAqHTBDixnHRWmDtJOLrCyqgRQ-f1XIvIZ1xDICs6XyDJrMcEeXj3-pr_aem_TwCdnaTDzYHlYpb-0E7OdA",
   },
-   {
+
+  {
     id: "haus-der-kultur",
     date: "2026-01-30",
     time: "20:00",
@@ -79,12 +84,17 @@ function formatDate(dateStr: string, language: string): string {
 export function GigsSection() {
   const { language, t } = useLanguage();
   const [openModal, setOpenModal] = useState<ModalKey | null>(null);
+
   return (
     <section id="gigs" className="section-padding bg-card">
       <div className="container mx-auto">
         <div className="text-center mb-16">
-          <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl mb-4">{t("gigs.title")}</h2>
-          <p className="text-muted-foreground text-lg max-w-xl mx-auto">{t("gigs.subtitle")}</p>
+          <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl mb-4">
+            {t("gigs.title")}
+          </h2>
+          <p className="text-muted-foreground text-lg max-w-xl mx-auto">
+            {t("gigs.subtitle")}
+          </p>
           <div className="w-20 h-px bg-primary mx-auto mt-8" />
         </div>
 
@@ -92,6 +102,7 @@ export function GigsSection() {
           <div className="max-w-4xl mx-auto space-y-6">
             {upcomingGigs.map((gig, index) => {
               const title = language === "de" ? gig.titleDe : gig.titleEn;
+
               return (
                 <article
                   key={gig.id}
@@ -102,8 +113,14 @@ export function GigsSection() {
                     <div className="flex items-start gap-4 md:w-1/4">
                       <Calendar className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
                       <div>
-                        <p className="font-medium">{formatDate(gig.date, language)}</p>
-                        {gig.time && <p className="text-muted-foreground text-sm">{gig.time}</p>}
+                        <p className="font-medium">
+                          {formatDate(gig.date, language)}
+                        </p>
+                        {gig.time && (
+                          <p className="text-muted-foreground text-sm">
+                            {gig.time}
+                          </p>
+                        )}
                       </div>
                     </div>
 
@@ -111,11 +128,16 @@ export function GigsSection() {
                       <h3 className="font-serif text-xl md:text-2xl mb-2 group-hover:text-primary transition-colors">
                         {title}
                       </h3>
+
                       <div className="flex items-center gap-2 text-muted-foreground">
                         <MapPin className="w-4 h-4" />
                         <span>
-                          {language === "de" ? (gig.venueDe ?? gig.venue) : (gig.venueEn ?? gig.venue)},{" "}
-                          {language === "de" ? (gig.cityDe ?? gig.city) : (gig.cityEn ?? gig.city)}
+                          {language === "de"
+                            ? (gig.venueDe ?? gig.venue)
+                            : (gig.venueEn ?? gig.venue)},{" "}
+                          {language === "de"
+                            ? (gig.cityDe ?? gig.city)
+                            : (gig.cityEn ?? gig.city)}
                         </span>
                       </div>
                     </div>
@@ -132,14 +154,21 @@ export function GigsSection() {
                           rel="noopener noreferrer"
                           className="inline-flex items-center gap-2 text-sm font-medium text-primary hover:underline"
                         >
-                          {language === "de" ? "Tickets kaufen" : "Buy Tickets"}
+                          {gig.id === "Polygenos" ? (
+                            language === "de" ? "Mehr Infos" : "More Info"
+                          ) : (
+                            language === "de" ? "Tickets kaufen" : "Buy Tickets"
+                          )}
                           <ExternalLink className="w-4 h-4" />
                         </a>
                       ) : (
                         <span className="text-sm italic text-muted-foreground">
-                          {language === "de" ? "Tickets folgen bald" : "Tickets coming soon"}
+                          {language === "de"
+                            ? "Tickets folgen bald"
+                            : "Tickets coming soon"}
                         </span>
                       )}
+
                       {gig.modal && (
                         <button
                           type="button"
@@ -156,7 +185,9 @@ export function GigsSection() {
             })}
           </div>
         ) : (
-          <p className="text-center text-muted-foreground italic">{t("gigs.empty")}</p>
+          <p className="text-center text-muted-foreground italic">
+            {t("gigs.empty")}
+          </p>
         )}
       </div>
 
@@ -194,9 +225,14 @@ export function GigsSection() {
                   />
                 </div>
 
-                <h3 className="font-serif text-3xl md:text-4xl mb-2">JoyWanna – Reimagined</h3>
+                <h3 className="font-serif text-3xl md:text-4xl mb-2">
+                  JoyWanna – Reimagined
+                </h3>
+
                 <p className="text-primary italic mb-6">
-                  {language === "de" ? "Bekannte Songs – neu gehört." : "Familiar songs – heard anew."}
+                  {language === "de"
+                    ? "Bekannte Songs – neu gehört."
+                    : "Familiar songs – heard anew."}
                 </p>
 
                 <p className="text-foreground/80 leading-relaxed mb-6">
@@ -209,7 +245,9 @@ export function GigsSection() {
                   <p className="text-sm uppercase tracking-wider text-muted-foreground mb-2">
                     {language === "de" ? "Besetzung" : "Line-up"}
                   </p>
-                  <p className="font-medium">JoyWanna – {language === "de" ? "Gesang, Klavier" : "Vocals, Piano"}</p>
+                  <p className="font-medium">
+                    JoyWanna – {language === "de" ? "Gesang, Klavier" : "Vocals, Piano"}
+                  </p>
                 </div>
 
                 <div className="mt-8 pt-6 border-t border-border text-sm text-muted-foreground">
@@ -220,8 +258,13 @@ export function GigsSection() {
 
             {openModal === "jade" && (
               <>
-                <h3 className="font-serif text-3xl md:text-4xl mb-2">Jade Jazz Jam</h3>
-                <p className="text-primary italic mb-6">JoyWanna & The Spicy Jam</p>
+                <h3 className="font-serif text-3xl md:text-4xl mb-2">
+                  Jade Jazz Jam
+                </h3>
+                <p className="text-primary italic mb-6">
+                  JoyWanna & The Spicy Jam
+                </p>
+
                 <div className="space-y-6">
                   <img
                     src={jadeJazzJamPoster}
@@ -230,6 +273,7 @@ export function GigsSection() {
                     loading="lazy"
                     decoding="async"
                   />
+
                   <img
                     src={jadeJazzJamPoster2}
                     alt="Jade Jazz Jam Poster 2"
@@ -238,6 +282,7 @@ export function GigsSection() {
                     decoding="async"
                   />
                 </div>
+
                 <div className="mt-8 pt-6 border-t border-border text-sm text-muted-foreground">
                   <p>24.05.2026 · 15:15 · Pumpwerk, Wilhelmshaven</p>
                 </div>

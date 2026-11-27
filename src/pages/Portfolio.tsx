@@ -51,6 +51,7 @@ import press4 from '@/assets/press/joywanna-press-4.webp';
 import press5 from '@/assets/press/joywanna-press-5.webp';
 import press6 from '@/assets/press/joywanna-press-6.webp';
 import press7 from '@/assets/press/joywanna-press-7.webp';
+import press8 from '@/assets/press/joywanna-press-8.webp';
 
 type PhotoEntry = {
   num: number;
@@ -434,6 +435,26 @@ type PressEntry = {
 };
 
 const pressClippings: PressEntry[] = [
+
+{
+    num: 8,
+    src: press8,
+    width: 1124,
+    height: 1638,
+    title: {
+      de: 'Just Voice & Piano – Ankündigung des Weihnachtskonzerts in der Oldenburger Sonntagszeitung',
+      en: 'Just Voice & Piano – Christmas Concert Announcement in the Oldenburg Sunday Newspaper',
+    },
+    description: {
+      de: 'Große Stimmen treffen auf Klavierklänge“ – die Oldenburger Sonntagszeitung kündigt unser Weihnachtskonzert „Just Voice & Piano“ mit Esther Filly und JoyWanna am 15. Dezember im PFL Oldenburg an.',
+      en: 'Powerful voices meet piano melodies” – the Oldenburg Sunday Newspaper announces our Christmas concert “Just Voice & Piano”, featuring Esther Filly and JoyWanna, on December 15 at the PFL in Oldenburg.',
+    },
+    alt: {
+      de: 'Zeitungsankündigung in der Oldenburger Sonntagszeitung für das Weihnachtskonzert „Just Voice & Piano“ mit Esther Filly und JoyWanna am 15. Dezember im PFL Oldenburg.',
+      en: 'Newspaper announcement in the Oldenburg Sunday Newspaper promoting the Christmas concert “Just Voice & Piano” featuring Esther Filly and JoyWanna on December 15 at the PFL in Oldenburg.',
+    },
+  },
+
 
   {
     num: 7,
