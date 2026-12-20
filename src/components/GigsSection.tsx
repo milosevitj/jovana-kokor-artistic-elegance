@@ -28,36 +28,6 @@ interface Gig {
 
 const upcomingGigs: Gig[] = [
   {
-    id: "Polygenos",
-    date: "2026-12-01",
-    time: "20:00",
-    venue: "Polyester",
-    venueDe: "Polyester",
-    venueEn: "Polyester",
-    city: "Oldenburg",
-    cityDe: "Oldenburg",
-    cityEn: "Oldenburg",
-    titleDe: "JoyWanna & The Spicy Jam live im Poly!",
-    titleEn: "JoyWanna & The Spicy Jam live at Poly!",
-    ticketUrl: "https://www.polygenos.de/2026/11/joywanna-the-spicy-jam-live-im-poly/",
-  },
-
-  {
-    id: "christmas-gala",
-    date: "2026-12-15",
-    time: "19:00",
-    venue: "Kulturzentrum PFL",
-    venueDe: "Kulturzentrum PFL",
-    venueEn: "Kulturzentrum PFL",
-    city: "Oldenburg",
-    cityDe: "Oldenburg",
-    cityEn: "Oldenburg",
-    titleDe: "Die Christmas Gala – Esther Filly & JoyWanna – Just Voice&Piano",
-    titleEn: "The Christmas Gala – Esther Filly & JoyWanna – Just Voice&Piano",
-    ticketUrl: "https://www.eventim-light.com/de/a/63650739d2c2fd7ad1d49e0e/e/69e616c7a0dffb398745e571?fbclid=IwY2xjawTYF_lleHRuA2FlbQIxMABicmlkETE0WlEzZ2h4dXFoVVpTcVdFc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHissoAqHTBDixnHRWmDtJOLrCyqgRQ-f1XIvIZ1xDICs6XyDJrMcEeXj3-pr_aem_TwCdnaTDzYHlYpb-0E7OdA",
-  },
-
-  {
     id: "haus-der-kultur",
     date: "2026-01-30",
     time: "20:00",
